@@ -2,7 +2,7 @@
 
 代理软件策略组图标库，适用于 Clash / Mihomo / Loon / Quantumult X 等客户端。
 
-全部图标为 400×300 长方形圆角 PNG。应用组使用官方品牌标志，地区组使用国旗。
+全部图标为 400×400 正方形画布 PNG，内容为 400×300 长方形圆角居中，上下透明边适配按正方形显示的客户端。应用组使用官方品牌标志，地区组使用国旗。
 
 ![总览](https://raw.githubusercontent.com/bornin7une/proxy-icons/main/overview.png)
 
@@ -57,3 +57,12 @@ https://raw.githubusercontent.com/bornin7une/proxy-icons/main/flags/Japan.png
 ```
 
 文件名使用国家英文名连写，如 `UnitedStatesofAmerica.png`、`SouthKorea.png`。
+
+## SVG 版
+
+`svg/` 目录是同一套图标的 SVG 版（策略组 26 个在 `svg/` 根下，国旗 271 个在 `svg/flags/`），适合支持 SVG 图标的客户端，如 Clash Verge。链接格式：
+
+```
+https://raw.githubusercontent.com/bornin7une/proxy-icons/main/svg/Default.svg
+https://raw.githubusercontent.com/bornin7une/proxy-icons/main/svg/flags/Japan.svg
+```
